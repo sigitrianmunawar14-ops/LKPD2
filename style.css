@@ -1,0 +1,194 @@
+/* ===================================================
+   TEMA TENTARA / MILITARY (LKPD JAVASCRIPT)
+   =================================================== */
+
+:root {
+    --bg-color: #111811;
+    --card-bg: #1e291e;
+    --primary-color: #31572c;
+    --accent-color: #4f772d;
+    --highlight-color: #90a955;
+    --text-color: #f1f5f9;
+    --text-muted: #a3b18a;
+    --answer-color: #d4a373; /* Aksen cokelat gurun/khaki khas militer */
+    --border-color: #384f38;
+    --code-bg: #0b0f0b;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    background-color: var(--card-bg);
+    padding: 25px;
+    border-radius: 10px;
+    border-bottom: 4px solid var(--accent-color);
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.header h1 {
+    font-size: 1.8rem;
+    color: var(--accent-color);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.header h2 {
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: var(--text-color);
+}
+
+/* CARDS / SECTIONS */
+.card {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.card h3 {
+    color: var(--accent-color);
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+    font-size: 1.15rem;
+}
+
+/* TABLES */
+.info-table, .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.info-table td {
+    padding: 8px 12px;
+    vertical-align: top;
+}
+
+.data-table th, .data-table td {
+    border: 1px solid var(--border-color);
+    padding: 10px 12px;
+    text-align: left;
+}
+
+.data-table th {
+    background-color: var(--primary-color);
+    color: var(--text-color);
+}
+
+.text-center th, .text-center td {
+    text-align: center;
+}
+
+/* CODE BLOCKS */
+.code-box {
+    background-color: var(--code-bg);
+    border-left: 4px solid var(--accent-color);
+    padding: 12px 15px;
+    border-radius: 4px;
+    font-family: 'Consolas', 'Courier New', Courier, monospace;
+    font-size: 0.95rem;
+    color: #e2e8f0;
+    margin: 15px 0;
+    overflow-x: auto;
+}
+
+.code-fill {
+    color: var(--answer-color);
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* HIGHLIGHTED ANSWERS */
+.answer {
+    color: var(--answer-color);
+    font-weight: 600;
+}
+
+.answer-list {
+    margin-left: 20px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+}
+
+.answer-list li {
+    margin-bottom: 5px;
+}
+
+/* CALLOUT & NOTES */
+.callout {
+    background-color: rgba(79, 119, 45, 0.15);
+    border-left: 4px solid var(--accent-color);
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 4px;
+}
+
+.notes-box {
+    margin-top: 15px;
+    padding: 12px;
+    background-color: var(--code-bg);
+    border-radius: 6px;
+    border: 1px dashed var(--accent-color);
+}
+
+/* CHECKBOX STYLING */
+.checkbox {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--accent-color);
+    border-radius: 3px;
+    line-height: 18px;
+    font-weight: bold;
+    color: transparent;
+}
+
+.checkbox.checked {
+    background-color: var(--accent-color);
+    color: var(--bg-color);
+}
+
+/* LISTS & OTHERS */
+ul, ol {
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+li {
+    margin-bottom: 4px;
+}
+
+code {
+    background-color: var(--code-bg);
+    color: var(--highlight-color);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: 'Consolas', monospace;
+    font-size: 0.9em;
+}
